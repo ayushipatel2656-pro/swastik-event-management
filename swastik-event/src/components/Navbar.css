@@ -70,10 +70,10 @@
 /* Hamburger Icon */
 
 .menu-icon{
-    display:none;
-    color:white;
-    font-size:30px;
-    cursor:pointer;
+    position:fixed;
+    top:25px;
+    right:25px;
+    z-index:1000;
 }
 
 /* Mobile */

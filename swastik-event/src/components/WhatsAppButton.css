@@ -26,6 +26,19 @@
     z-index:9999;
 }
 
+
+@media (max-width:768px){
+
+.scroll-top{
+    right:15px;
+    bottom:90px;
+    width:55px;
+    height:55px;
+}
+
+}
+
+
 .whatsapp-btn:hover{
     transform:scale(1.12);
     background:#1ebe5d;
