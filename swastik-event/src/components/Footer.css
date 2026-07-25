@@ -1,6 +1,6 @@
 .footer{
-    background:#0d0d0d;
-    color:#ffffff;
+    background:var(--bg);
+    color:var(--text);
     padding:80px 8% 20px;
 }
 
@@ -23,7 +23,7 @@
 }
 
 .footer-box p{
-    color:#cccccc;
+    color:var(--text2);
     line-height:1.8;
     margin-bottom:15px;
 }
@@ -59,8 +59,8 @@
 .social-icons a{
     width:45px;
     height:45px;
-    background:#1d1d1d;
-    color:white;
+    background:var(--card);
+    color:var(--text);
     display:flex;
     justify-content:center;
     align-items:center;

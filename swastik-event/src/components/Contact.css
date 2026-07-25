@@ -1,6 +1,6 @@
 .contact {
-  background: #111;
-  color: #fff;
+  background:var(--bg);
+  color: var(--text);
   padding: 100px 8%;
 }
 
@@ -26,7 +26,7 @@
 .contact-heading p {
   width: 70%;
   margin: auto;
-  color: #ddd;
+  color: var(--text2);
   line-height: 1.8;
   font-size: 20px;
 }
@@ -42,7 +42,7 @@
 /* Contact Info */
 
 .contact-info {
-  background: #1d1d1d;
+  background:var(--card);
   padding: 45px;
   border-radius: 20px;
 }
@@ -71,7 +71,7 @@
   justify-content: center;
   align-items: center;
   font-size: 35px;
-  color: white;
+  color:var(--text);
   flex-shrink: 0;
 }
 
@@ -91,7 +91,7 @@
 /* Form */
 
 .contact-form {
-  background: #1d1d1d;
+  background: var(--card);
   padding: 45px;
   border-radius: 20px;
 }
@@ -111,7 +111,7 @@
   border: none;
   outline: none;
   border-radius: 10px;
-  background: #2c2c2c;
+  background: var(--card);
   color: white;
   font-size: 18px;
 }
@@ -172,7 +172,7 @@
   font-size:42px;
 }
 
-.contact-heading p{
+.info-box p{
   width:100%;
   font-size:18px;
 }

@@ -46,9 +46,14 @@ function Services() {
             <li>Flower Bouquet Making</li>
             <li>All Event Decoration</li>
             <li>SFX Fire Works</li>
+            <li>Haldi decoration</li>
+            <li>Car decoration</li>
+            <li>Balloons decoration</li>
+            <li>Kankotri lekhan decoration</li>
+            <li>Flower decoration</li>
           </ul>
 
-        </div>
+        </div> 
 
         {/* Machines */}
 

@@ -4,16 +4,25 @@ import { FaBars, FaTimes } from "react-icons/fa";
 import "./Navbar.css";
 import logo from "../assets/images/logo.png";
 
+
+
+import { FaMoon, FaSun } from "react-icons/fa";
+import { useTheme } from "../context/ThemeContext";
+
+
+
 function Navbar() {
 
   const [menuOpen, setMenuOpen] = useState(false);
 
+  const { theme, toggleTheme } = useTheme();
+
   return (
     <nav className="navbar">
 
-      <div className="logo">
-        <img src={logo} alt="Swastik Logo" />
-      </div>
+      <Link to="/" className="logo">
+    <img src={logo} alt="Swastik Logo" />
+</Link>
 
       <ul className={menuOpen ? "nav-links active" : "nav-links"}>
 
@@ -49,10 +58,16 @@ function Navbar() {
 
       </ul>
 
+
+
+
+
+
       <div
         className="menu-icon"
         onClick={() => setMenuOpen(!menuOpen)}
       >
+        
         {menuOpen ? <FaTimes /> : <FaBars />}
       </div>
 
