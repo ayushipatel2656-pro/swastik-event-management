@@ -1,3 +1,4 @@
+
 import "./Contact.css";
 import { useState } from "react";
 
@@ -27,7 +28,6 @@ function Contact() {
   };
 
   const handleSubmit = () => {
-
     if (
       !formData.name ||
       !formData.phone ||
@@ -42,20 +42,13 @@ function Contact() {
     const text = `
 🌸 *New Event Booking* 🌸
 
-👤 Name : ${formData.name}
-
-📞 Phone : ${formData.phone}
-
-📧 Email : ${formData.email}
-
-🎉 Event Type : ${formData.event}
-
-📅 Event Date : ${formData.date}
-
-📍 Event Location : ${formData.location}
-
-💬 Message :
-${formData.message}
+👤 Name: ${formData.name}
+📞 Phone: ${formData.phone}
+📧 Email: ${formData.email}
+🎉 Event Type: ${formData.event}
+📅 Event Date: ${formData.date}
+📍 Event Location: ${formData.location}
+💬 Message: ${formData.message}
 `;
 
     const url = `https://wa.me/916356582936?text=${encodeURIComponent(text)}`;
@@ -67,16 +60,12 @@ ${formData.message}
     <section className="contact" data-aos="fade-left">
 
       <div className="contact-heading">
-
         <h4>GET IN TOUCH</h4>
-
         <h2>Let's Create Your Dream Event</h2>
-
         <p>
           We are always ready to make your special moments unforgettable.
           Contact us today and let's plan something amazing together.
         </p>
-
       </div>
 
       <div className="contact-container">
@@ -87,6 +76,8 @@ ${formData.message}
 
           <h3>Contact Information</h3>
 
+          {/* Phone */}
+
           <div className="info-box">
             <div className="icon">
               <FaPhoneAlt />
@@ -94,9 +85,13 @@ ${formData.message}
 
             <div>
               <h4>Phone</h4>
-              <p>+91 63565 82936</p>
+              <a href="tel:+916356582936">
+                +91 63565 82936
+              </a>
             </div>
           </div>
+
+          {/* WhatsApp */}
 
           <div className="info-box">
             <div className="icon">
@@ -105,9 +100,17 @@ ${formData.message}
 
             <div>
               <h4>WhatsApp</h4>
-              <p>+91 63565 82936</p>
+              <a
+                href="https://wa.me/916356582936?text=Hello%20Swastik%20Event%20Management"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                +91 63565 82936
+              </a>
             </div>
           </div>
+
+          {/* Email */}
 
           <div className="info-box">
             <div className="icon">
@@ -116,9 +119,13 @@ ${formData.message}
 
             <div>
               <h4>Email</h4>
-              <p>dhavalpatel011006@gmail.com</p>
+              <a href="mailto:dhavalpatel011006@gmail.com">
+                dhavalpatel011006@gmail.com
+              </a>
             </div>
           </div>
+
+          {/* Location */}
 
           <div className="info-box">
             <div className="icon">
@@ -127,11 +134,17 @@ ${formData.message}
 
             <div>
               <h4>Location</h4>
-              <p>
-                 Tadkeshwar, Main Road,<br />
-                 Areth, Surat,<br />
-                 Gujarat, India
-              </p>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Tadkeshwar%2C+Main+Road%2C+Areth%2C+Surat%2C+Gujarat%2C+India"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Tadkeshwar, Main Road,
+                <br />
+                Areth, Surat,
+                <br />
+                Gujarat, India
+              </a>
             </div>
           </div>
 
@@ -160,7 +173,7 @@ ${formData.message}
           />
 
           <input
-            type="text"
+            type="tel"
             name="phone"
             placeholder="Phone Number"
             value={formData.phone}
@@ -173,13 +186,14 @@ ${formData.message}
             onChange={handleChange}
           >
             <option value="">Select Event Type</option>
-            <option>Wedding</option>
-            <option>Reception</option>
-            <option>Birthday</option>
-            <option>Engagement</option>
-            <option>Corporate Event</option>
-            <option>Anniversary</option>
-            <option>Baby Shower</option>
+            <option value="Wedding">Wedding</option>
+            <option value="Reception">Reception</option>
+            <option value="Birthday">Birthday</option>
+            <option value="Engagement">Engagement</option>
+            <option value="Corporate Event">Corporate Event</option>
+            <option value="Anniversary">Anniversary</option>
+            <option value="Baby Shower">Baby Shower</option>
+            <option value="Other">Other</option>
           </select>
 
           <input
